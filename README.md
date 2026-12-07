@@ -154,6 +154,7 @@ Dokumentacja ma zawierać:
 - Wnioski, zrealizowane funkcje i możliwe usprawnienia.
 
 Źródła LaTeX i PDF mają trafić do repozytorium.
+
 Sposób oddania dla obu przedmiotów zostanie uzgodniony.
 
 Prezentacja obejmuje działające wdrożenie, instalowalną aplikację
